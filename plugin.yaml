@@ -2,7 +2,7 @@ apiVersion: atmos/v1
 kind: AtmosPluginConfig
 metadata:
   name: noeljackson/openbao-auth
-  version: 0.1.1
+  version: 0.1.2
   display_name: OpenBao authentication
   description: Bounded native Atmos OpenBao JWT exchange with optional local OIDC
     session integration
@@ -27,7 +27,7 @@ spec:
     contracts:
       auth.provider: '>=1'
       auth.identity: '>=1'
-    atmos: '>=1.235.0'
+    atmos: '>=1.235.0 || >=1.235.1-0'
   capabilities:
     auth:
       providers:

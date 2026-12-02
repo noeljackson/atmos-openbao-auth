@@ -150,6 +150,13 @@ in `go.mod`; Atmos manages the other tools through `.tool-versions` and a frozen
 bootstrap helper. The SDK is pinned to released Atmos source while
 upstream's independently tagged SDK module is unavailable.
 
+The minimum released host API is Atmos 1.235.0. The manifest also explicitly
+admits prereleases from 1.235.1 onward, so consumers can pin a maintenance
+nightly containing a required host fix. Prereleases of 1.235.0 remain excluded.
+A compatible version still needs qualification with the consumer's pinned
+packages and signature policy; the range does not qualify every future host.
+The compatibility regression uses the same semantic-version parser as Atmos.
+
 ```sh
 go test -race ./...
 go vet ./...
